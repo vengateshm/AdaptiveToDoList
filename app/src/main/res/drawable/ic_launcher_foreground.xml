@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clipboard Outline (centered in 108x108) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,26c-2.2,0 -4,1.8 -4,4v48c0,2.2 1.8,4 4,4h40c2.2,0 4,-1.8 4,-4V30c0,-2.2 -1.8,-4 -4,-4H62c-0.5,-2.3 -2.5,-4 -5,-4s-4.5,1.7 -5,4H34zM57,26c1.1,0 2,0.9 2,2s-0.9,2 -2,2s-2,-0.9 -2,-2S55.9,26 57,26z" />
+
+    <!-- Checklist Items -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M40,42h28v4H40z" />
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M40,52h28v4H40z" />
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M40,62h20v4H40z" />
+
+    <!-- Checkmark Badge (bottom right) -->
+    <path
+        android:fillColor="#00C853"
+        android:pathData="M78,72a12,12 0 1,0 -24,0a12,12 0 1,0 24,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,72l4,4l8,-8l1.5,1.5l-9.5,9.5l-5.5,-5.5z" />
+</vector>
